@@ -1,0 +1,1 @@
+Man tippert seinen Code in den Editor und bestimmte Teile bekommen eine andere Farbe. Dies trägt zur Übersichtlichkeit bei.
